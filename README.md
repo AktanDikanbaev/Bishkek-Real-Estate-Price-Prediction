@@ -82,6 +82,6 @@
 **{Aktan Dikanbaev}**  
 Data Science Enthusiast | Machine Learning Developer  
 
-Email: {dikanbaevaktan3@gmail.com}  
+Email: {aktandikanbaev3@gmail.com}  
 GitHub: [https://github.com/{AktanDikanbaev}]
 
